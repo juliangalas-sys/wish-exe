@@ -1,0 +1,16 @@
+WISH.exe — prototyp od nowa
+
+1. Rozpakuj ZIP.
+2. Wgraj wszystkie pliki z tego folderu do głównego katalogu repozytorium GitHub Pages, zastępując stare pliki o tych samych nazwach.
+3. Zrób commit.
+4. Po zakończeniu wdrożenia otwórz stronę i odśwież ją twardo (Ctrl+F5).
+
+TRYB DEMO:
+- Rejestracja: wybierz NOWE KONTO, wpisz e-mail, hasło (min. 6 znaków) i kod FIRST.
+- Logowanie: użyj tych samych danych w tej samej przeglądarce.
+- Dane są przechowywane lokalnie w przeglądarce.
+- Rozmowy z UNKNOWN_01/02/03 mają przygotowane, symulowane odpowiedzi. To nie jest jeszcze prawdziwe AI.
+- Losowe wiadomości mogą pojawiać się co pewien czas tylko wtedy, gdy aplikacja jest otwarta.
+- Powiadomienie testowe pojawia się po kliknięciu ikony powiadomień; nie ma jeszcze zdalnych powiadomień push.
+
+WAŻNE: nie wpisuj prawdziwych sekretów ani danych prywatnych. To fikcyjna aplikacja demonstracyjna.
