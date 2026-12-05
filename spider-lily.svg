@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420">
+<defs>
+ <linearGradient id="petal" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#570811"/><stop offset=".48" stop-color="#c51c32"/><stop offset="1" stop-color="#ff5265"/></linearGradient>
+ <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f1323"/><stop offset="1" stop-color="#e33a4d"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke="url(#petal)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+ <path d="M258 222 C220 163 156 112 78 90 C119 139 157 184 236 236"/>
+ <path d="M257 220 C208 153 185 85 194 24 C224 78 251 134 268 215"/>
+ <path d="M263 220 C267 147 304 78 363 35 C343 104 318 169 274 230"/>
+ <path d="M268 226 C324 166 391 139 470 144 C407 178 345 211 277 241"/>
+ <path d="M264 235 C335 218 411 233 468 279 C393 266 333 258 270 250"/>
+ <path d="M250 232 C213 269 176 326 166 393 C215 343 247 293 262 245"/>
+ <path d="M254 227 C204 207 135 207 72 236 C138 249 199 247 259 239"/>
+ <path d="M260 225 C291 275 312 334 304 400 C280 339 264 286 259 241"/>
+</g>
+<g fill="none" stroke="url(#stem)" stroke-width="3" stroke-linecap="round">
+ <path d="M260 225 Q225 154 126 116"/><path d="M260 225 Q237 135 209 58"/>
+ <path d="M260 225 Q283 134 337 74"/><path d="M260 225 Q345 171 430 159"/>
+ <path d="M260 225 Q354 231 431 265"/><path d="M260 225 Q218 306 182 364"/>
+ <path d="M260 225 Q169 219 101 234"/><path d="M260 225 Q286 309 291 371"/>
+</g>
+<g stroke="#ed7180" stroke-width="2" fill="none" stroke-linecap="round">
+ <path d="M260 225 Q224 184 185 171"/><path d="M260 225 Q248 171 250 132"/>
+ <path d="M260 225 Q294 179 325 158"/><path d="M260 225 Q316 218 354 221"/>
+ <path d="M260 225 Q299 259 326 292"/><path d="M260 225 Q247 282 236 318"/>
+</g>
+<circle cx="260" cy="226" r="10" fill="#f3a0a9"/><circle cx="260" cy="226" r="4" fill="#fff0f1"/>
+</svg>

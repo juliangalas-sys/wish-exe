@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="WISH.exe — tajemnicza, fikcyjna przestrzeń zagadek i życzeń.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>WISH.exe</title>
+</head>
+<body>
+  <div class="scanlines"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="WISH.exe">WISH<span>.</span>exe</a>
+    <div class="top-right"><span id="connection" class="status">TRYB LOKALNY</span><button id="notifyBtn" class="icon-btn" title="Włącz powiadomienia">♧</button></div>
+  </header>
+
+  <main>
+    <section id="authView" class="auth-wrap">
+      <div class="eyebrow">SYSTEM ŻYCZEŃ // TERMINAL 03</div>
+      <div class="lily-mark" aria-hidden="true"><img src="spider-lily.svg" alt=""></div>
+      <h1>TO, CZEGO<br><em>PRAGNIESZ.</em></h1>
+      <p class="muted">Nie wszystko, co zapiszesz, powinno zostać wypowiedziane na głos.</p>
+      <div class="panel auth-panel">
+        <div class="tabs"><button class="tab active" data-tab="login">ZALOGUJ</button><button class="tab" data-tab="signup">NOWE KONTO</button></div>
+        <label>ADRES E-MAIL<input id="email" type="email" autocomplete="email" placeholder="twoj@email.com"></label>
+        <label>HASŁO<input id="password" type="password" autocomplete="current-password" placeholder="Minimum 6 znaków"></label>
+        <label id="inviteLabel" class="hidden">KOD ZAPROSZENIA<input id="inviteCode" maxlength="12" placeholder="np. WISH-7K2P"></label>
+        <button id="authSubmit" class="primary">WEJDŹ DO SYSTEMU <span>↗</span></button>
+        <p id="authHint" class="hint">W trybie demonstracyjnym konto zostaje zapisane tylko na tym urządzeniu.</p>
+      </div>
+      <p class="tiny">FIKCYJNA GRA FABULARNA. ŻYCZENIA NIE MAJĄ MOCY SPRAWCZEJ.</p>
+    </section>
+
+    <section id="appView" class="hidden">
+      <div class="welcome">
+        <div><div class="eyebrow">POŁĄCZENIE NAWIĄZANE</div><h2>Witaj w <em>systemie.</em></h2></div>
+        <button id="logoutBtn" class="text-btn">WYLOGUJ</button>
+      </div>
+      <nav class="nav">
+        <button class="nav-btn active" data-page="wishPage">ŻYCZENIE</button>
+        <button class="nav-btn" data-page="messagesPage">WIADOMOŚCI <span id="unreadDot" class="dot hidden"></span></button>
+        <button class="nav-btn" data-page="invitePage">ZAPROSZENIA</button>
+      </nav>
+
+      <section id="wishPage" class="page">
+        <div class="panel wish-panel">
+          <div class="eyebrow">01 / FORMULARZ</div>
+          <h3>Jakie jest<br>twoje życzenie?</h3>
+          <p class="muted">Wpisz je. System odpowie fikcyjną wiadomością — to element opowieści, nie prawdziwa obietnica.</p>
+          <textarea id="wishInput" maxlength="240" placeholder="Zapisz swoje życzenie..."></textarea>
+          <div class="form-foot"><span id="charCount">0 / 240</span><button id="wishSubmit" class="primary">ZAPISZ ŻYCZENIE ↗</button></div>
+          <p id="wishResult" class="result hidden"></p>
+        </div>
+        <div class="panel history-panel"><div class="eyebrow">ARCHIWUM</div><h3>Ostatnie wpisy</h3><div id="wishHistory" class="empty">Brak zapisanych życzeń.</div></div>
+      </section>
+
+      <section id="messagesPage" class="page hidden">
+        <div class="eyebrow">02 / SKRZYNKA ODBIORCZA</div><h3>Wiadomości</h3>
+        <div id="messageList" class="message-list"><div class="empty">Cisza po drugiej stronie.</div></div>
+      </section>
+
+      <section id="invitePage" class="page hidden">
+        <div class="panel">
+          <div class="eyebrow">03 / DOSTĘP</div><h3>Przekaż dalej.</h3>
+          <p class="muted">Wygeneruj jednorazowy kod i przekaż go osobie, którą zapraszasz do fikcyjnej historii.</p>
+          <button id="makeInvite" class="primary">UTWÓRZ KOD ↗</button>
+          <div id="inviteOutput" class="invite-output hidden"></div>
+          <h4>Twoje zaproszenia</h4><div id="inviteList" class="empty">Nie utworzono jeszcze kodów.</div>
+        </div>
+        <p class="tiny">Udostępniaj kod wyłącznie osobom, które znasz. Nie podawaj nikomu hasła ani prywatnych danych.</p>
+      </section>
+    </section>
+  </main>
+  <footer>WISH.exe <span>•</span> BUILD 1.0 <span>•</span> FICTIONAL EXPERIENCE</footer>
+  <div id="toast" role="status" class="toast hidden"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
